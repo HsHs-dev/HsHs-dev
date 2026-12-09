@@ -136,7 +136,7 @@ flowchart TD
 
     UI -.- WEBP["Built:<br/>Memory Sequence<br/>Frontend Mentor · Pomocode"]
 
-    FSO --> NOW["📍 I AM HERE<br/>TypeScript · Node.js · Express<br/>MongoDB · Building Quoll"]
+    FSO --> NOW["📍 I AM HERE<br/>TypeScript · Node.js · Express<br/>MongoDB · Building Figmouse"]
 
     SYSP -.-> NEXT["2027 UPCOMING: Beyond the abstractions<br/>Operating Systems · Networking"]
     NOW -.-> NEXT
@@ -268,7 +268,7 @@ flowchart TD
 
 <img align="right" src="./assets/workbench-scene.svg" width="174" alt="Animated workstation with a coding monitor, coffee, and a plant" />
 
-- **Building:** Quoll — a cross-platform desktop app exploring the features of `yt-dlp` (early prototype).
+- **Building:** Figmouse — a cross-platform desktop app exploring the features of `yt-dlp` (early prototype).
 - **Learning:** TypeScript and full-stack development through [Full Stack Open](https://github.com/HsHs-dev/Typescript-Full-Stack-Open).
 - **Exploring:** Operating systems, computer architecture, and low-level programming.
 
