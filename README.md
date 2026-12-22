@@ -8,7 +8,7 @@ My interests stretch from responsive interfaces to assembly language and compute
   <a href="https://hshsdev.pages.dev/"><img src="./assets/contact-website.svg" width="306" alt="Hassan's Digital Space, my personal website" /></a>
 </p>
 
-## Explore by domain
+## Explore by domain <img src="./assets/title-domains.svg" width="44" height="44" align="absmiddle" alt="" />
 
 <p align="center"><a href="#frontend"><img align="top" src="./assets/domains/frontend.svg" width="25%" alt="Frontend" /></a><a href="#graphics-and-games"><img align="top" src="./assets/domains/graphics-and-games.svg" width="25%" alt="Graphics and games" /></a><a href="#full-stack"><img align="top" src="./assets/domains/full-stack.svg" width="25%" alt="Full stack" /></a><a href="#algorithms"><img align="top" src="./assets/domains/algorithms.svg" width="25%" alt="Algorithms" /></a><a href="#systems"><img align="top" src="./assets/domains/systems.svg" width="25%" alt="Systems" /></a><a href="#linux-and-security"><img align="top" src="./assets/domains/linux-and-security.svg" width="25%" alt="Linux and security" /></a><a href="#architecture"><img align="top" src="./assets/domains/architecture.svg" width="25%" alt="Architecture" /></a><a href="#tools"><img align="top" src="./assets/domains/tools.svg" width="25%" alt="Tools" /></a></p>
 
@@ -27,7 +27,7 @@ Interfaces people can touch.
 
 **Courses:** [UW-Madison CS571](https://github.com/HsHs-dev/UW-Madison-CS571) · [JavaScript30](https://github.com/HsHs-dev/javascript30) · [Eloquent JavaScript](https://eloquentjavascript.net/)
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
 ### Graphics and games
 
@@ -42,7 +42,7 @@ Drawing with math, one pixel at a time.
 
 **Courses:** [Harvard's CS50 2D Game Development](https://github.com/HsHs-dev/cs50-games)
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
 ### Full stack
 
@@ -54,7 +54,7 @@ From the browser to the database and back.
 
 **Courses:** [Full Stack Open](https://github.com/HsHs-dev/fullstack-open) · [Full Stack Open: TypeScript](https://github.com/HsHs-dev/Typescript-Full-Stack-Open)
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
 ### Algorithms
 
@@ -70,7 +70,7 @@ Data structures, and the design decisions around them.
 
 **Courses:** [Berkeley CS61A](https://github.com/HsHs-dev/CS61A) · [Berkeley CS61B](https://github.com/HsHs-dev/UCB-CS61B) · [Princeton Algorithms](https://github.com/HsHs-dev/Algorithms) · [MIT 6.031](https://github.com/HsHs-dev/MIT-Software-Construction-6.031) · [Exercism](https://github.com/HsHs-dev/exercism-solutions)
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
 ### Systems
 
@@ -84,7 +84,7 @@ Close to the kernel, far from the framework.
 
 **Courses:** [CMU 15-213 / CS:APP](https://github.com/HsHs-dev/ICS-15-213-2015) · [C Programming: A Modern Approach](https://github.com/HsHs-dev/C-Programming-A-Modern-Approach) · [Stanford CS106L](https://github.com/HsHs-dev/Stanford-CS106L)
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
 ### Linux and security
 
@@ -97,7 +97,7 @@ Living in the shell, and learning how things break.
 
 **Courses:** [Berkeley Sysadmin DeCal](https://github.com/HsHs-dev/SysadminDeCal) · [OverTheWire Bandit](https://github.com/HsHs-dev/overthewire-bandit)
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
 ### Architecture
 
@@ -110,7 +110,7 @@ What the software finally stands on.
 
 **Courses:** [Berkeley CS61C](https://github.com/HsHs-dev/UCB-CS61C) · [Nand to Tetris](https://github.com/HsHs-dev/From-Nand-to-Tetris)
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
 ### Tools
 
@@ -122,9 +122,9 @@ What I use to build everything above.
 | **[Neovim configuration](https://github.com/HsHs-dev/nvim-config)**<br><sub>Lua</sub> | Language servers, debugging and the editor setup behind the work. |
 | **[bro](https://github.com/oovaa/bro/pull/12)**<br><sub>JavaScript, open source</sub> | My merged pull request, which gave this CLI its colors and progress spinner. |
 
-<sub><a href="#explore-by-domain">Back to domains</a></sub>
+<sub><a href="#explore-by-domain-">Back to domains</a></sub>
 
-## On my workbench
+## On my workbench <img src="./assets/title-workbench.svg" width="44" height="44" align="absmiddle" alt="" />
 
 <img align="right" src="./assets/workbench-scene.svg" width="174" alt="" />
 
@@ -194,7 +194,7 @@ My guides are [Teach Yourself CS](https://teachyourselfcs.com/) and [CS DIY](htt
   <img src="./assets/contributions.light.svg" width="100%" alt="GitHub contributions and activity over time" />
 </picture>
 
-## Elsewhere
+## Elsewhere <img src="./assets/title-elsewhere.svg" width="44" height="44" align="absmiddle" alt="" />
 
 <p align="center">
   <a href="https://www.twitch.tv/hshs_dev"><img src="./assets/contact-twitch.svg" width="306" alt="Twitch" /></a>
