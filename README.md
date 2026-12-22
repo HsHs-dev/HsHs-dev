@@ -297,11 +297,12 @@ flowchart TD
 ## Elsewhere
 
 <p align="center">
-  <a href="https://hshs-dev.github.io/cs2day/"><img src="./assets/contact-cs2day.svg" width="306" alt="CS2Day" /></a>
-  <a href="https://www.linkedin.com/in/hshsdev/"><img src="./assets/contact-linkedin.svg" width="306" alt="LinkedIn" /></a>
+  <a href="https://hshsdev.pages.dev/"><img src="./assets/contact-website.svg" width="306" alt="Hassan's Digital Space, my personal website" /></a>
+  <a href="https://www.twitch.tv/hshs_dev"><img src="./assets/contact-twitch.svg" width="306" alt="Twitch" /></a>
   <a href="https://x.com/Hshs_dev"><img src="./assets/contact-x.svg" width="306" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/hshsdev/"><img src="./assets/contact-linkedin.svg" width="306" alt="LinkedIn" /></a>
   <a href="https://pwn.college/hacker/hshs-dev"><img src="./assets/contact-pwncollege.svg" width="306" alt="pwn.college" /></a>
-  <a href="https://twitch.tv/hshs_dev"><img src="./assets/contact-twitch.svg" width="306" alt="Twitch" /></a>
+  <a href="https://hshs-dev.github.io/cs2day/"><img src="./assets/contact-cs2day.svg" width="306" alt="CS2Day (deprecated)" /></a>
 </p>
 
 ---
