@@ -14,12 +14,14 @@ My interests stretch from responsive interfaces to assembly language and compute
 
 Interfaces people can touch.
 
-- **[Hassan's Digital Space](https://github.com/HsHs-dev/personal-website)**: my website, with four rooms behind Three.js doors. [Visit](https://hshsdev.pages.dev/) *React, TypeScript, Three.js*
-- **[Memory Sequence](https://github.com/HsHs-dev/react-memory-game)**: a small game about paying attention, one illuminated square at a time. [Play](https://hshs-dev.github.io/react-memory-game/) *React, Motion, Web Audio*
-- **[Brutal Tomato](https://github.com/HsHs-dev/brutal-tomato)**: a neo-brutalist Pomodoro timer with adjustable sessions and breaks. [Open](https://brutal-tomato.netlify.app/) *React, Tailwind CSS*
-- **[Frontend Mentor gallery](https://github.com/HsHs-dev/frontend-mentors-challenges-gallery)**: responsive web interfaces built from real-world design challenges. [Open](https://hshs-dev.github.io/frontend-mentors-challenges-gallery/) *HTML, CSS, JavaScript*
-- **[Arrows Combat docs](https://github.com/HsHs-dev/arrows-combat-docs)**: a documentation site for an Unreal Engine plugin. *Astro, Starlight*
-- **[JavaScript projects](https://github.com/HsHs-dev/JS-Projects)**: a bunch of projects I attempted. *JavaScript*
+| Project | What it is |
+| :-- | :-- |
+| **[Hassan's Digital Space](https://github.com/HsHs-dev/personal-website)**<br><sub>React, TypeScript, Three.js</sub> | My website, with four rooms behind Three.js doors. [Visit](https://hshsdev.pages.dev/) |
+| **[Memory Sequence](https://github.com/HsHs-dev/react-memory-game)**<br><sub>React, Motion, Web Audio</sub> | A small game about paying attention, one illuminated square at a time. [Play](https://hshs-dev.github.io/react-memory-game/) |
+| **[Brutal Tomato](https://github.com/HsHs-dev/brutal-tomato)**<br><sub>React, Tailwind CSS</sub> | A neo-brutalist Pomodoro timer with adjustable sessions and breaks. [Open](https://brutal-tomato.netlify.app/) |
+| **[Frontend Mentor gallery](https://github.com/HsHs-dev/frontend-mentors-challenges-gallery)**<br><sub>HTML, CSS, JavaScript</sub> | Responsive web interfaces built from real-world design challenges. [Open](https://hshs-dev.github.io/frontend-mentors-challenges-gallery/) |
+| **[Arrows Combat docs](https://github.com/HsHs-dev/arrows-combat-docs)**<br><sub>Astro, Starlight</sub> | A documentation site for an Unreal Engine plugin. |
+| **[JavaScript projects](https://github.com/HsHs-dev/JS-Projects)**<br><sub>JavaScript</sub> | A bunch of projects I attempted. |
 
 **Courses:** [UW-Madison CS571](https://github.com/HsHs-dev/UW-Madison-CS571), [JavaScript30](https://github.com/HsHs-dev/javascript30), [Eloquent JavaScript](https://eloquentjavascript.net/)
 
@@ -29,10 +31,12 @@ Interfaces people can touch.
 
 Drawing with math, one pixel at a time.
 
-- **[3D projection](https://github.com/HsHs-dev/tsoding-formula)**: a rotating wireframe cube on a two-dimensional screen. *Lua, LÖVE2D*
-- **[Pytri](https://github.com/HsHs-dev/pytri)**: a rotating RGB triangle rasterized pixel by pixel. *Python, Pygame*
-- **[Shader studies](https://github.com/HsHs-dev/shaders)**: small experiments from The Book of Shaders. *GLSL, Lua*
-- **[DVD bounce](https://github.com/HsHs-dev/dvd-bouncing-logo)**: the familiar bouncing logo. *Lua, LÖVE2D*
+| Project | What it is |
+| :-- | :-- |
+| **[3D projection](https://github.com/HsHs-dev/tsoding-formula)**<br><sub>Lua, LÖVE2D</sub> | A rotating wireframe cube on a two-dimensional screen. |
+| **[Pytri](https://github.com/HsHs-dev/pytri)**<br><sub>Python, Pygame</sub> | A rotating RGB triangle rasterized pixel by pixel. |
+| **[Shader studies](https://github.com/HsHs-dev/shaders)**<br><sub>GLSL, Lua</sub> | Small experiments from The Book of Shaders. |
+| **[DVD bounce](https://github.com/HsHs-dev/dvd-bouncing-logo)**<br><sub>Lua, LÖVE2D</sub> | The familiar bouncing logo. |
 
 **Courses:** [Harvard's CS50 2D Game Development](https://github.com/HsHs-dev/cs50-games)
 
@@ -42,7 +46,9 @@ Drawing with math, one pixel at a time.
 
 From the browser to the database and back.
 
-- **[Phonebook](https://github.com/HsHs-dev/phonebook-app)**: a REST API and MongoDB-backed address book served alongside its frontend. [Demo](https://phonebook-app-05ao.onrender.com/) *Node.js, Express, MongoDB*
+| Project | What it is |
+| :-- | :-- |
+| **[Phonebook](https://github.com/HsHs-dev/phonebook-app)**<br><sub>Node.js, Express, MongoDB</sub> | A REST API and MongoDB-backed address book served alongside its frontend. [Demo](https://phonebook-app-05ao.onrender.com/) |
 
 **Courses:** [Full Stack Open](https://github.com/HsHs-dev/fullstack-open), [Full Stack Open: TypeScript](https://github.com/HsHs-dev/Typescript-Full-Stack-Open)
 
@@ -52,11 +58,13 @@ From the browser to the database and back.
 
 Data structures, and the design decisions around them.
 
-- **[Gitlet](https://github.com/HsHs-dev/gitlet)**: a Git-like version-control system with snapshots, branches and merging. *Java, CS61B*
-- **[Hangman](https://github.com/HsHs-dev/java-hangman)**: a simple game from my early programming days. *Java*
-- **[Problem solving](https://github.com/HsHs-dev/DSA-ProblemSolving)**: my NeetCode solutions. *Java*
-- **[Advent of Code 2025](https://github.com/HsHs-dev/aoc-2025)**: my 2025 solutions, in two languages. *C, JavaScript*
-- **[Advent of Code 2023](https://github.com/HsHs-dev/Advent-Of-Code-2023-Solutions)**: my 2023 solutions. *Java*
+| Project | What it is |
+| :-- | :-- |
+| **[Gitlet](https://github.com/HsHs-dev/gitlet)**<br><sub>Java, CS61B</sub> | A Git-like version-control system with snapshots, branches and merging. |
+| **[Hangman](https://github.com/HsHs-dev/java-hangman)**<br><sub>Java</sub> | A simple game from my early programming days. |
+| **[Problem solving](https://github.com/HsHs-dev/DSA-ProblemSolving)**<br><sub>Java</sub> | My NeetCode solutions. |
+| **[Advent of Code 2025](https://github.com/HsHs-dev/aoc-2025)**<br><sub>C, JavaScript</sub> | My 2025 solutions, in two languages. |
+| **[Advent of Code 2023](https://github.com/HsHs-dev/Advent-Of-Code-2023-Solutions)**<br><sub>Java</sub> | My 2023 solutions. |
 
 **Courses:** [Berkeley CS61A](https://github.com/HsHs-dev/CS61A), [Berkeley CS61B](https://github.com/HsHs-dev/UCB-CS61B), [Princeton Algorithms](https://github.com/HsHs-dev/Algorithms), [MIT 6.031](https://github.com/HsHs-dev/MIT-Software-Construction-6.031), [Exercism](https://github.com/HsHs-dev/exercism-solutions)
 
@@ -66,9 +74,11 @@ Data structures, and the design decisions around them.
 
 Close to the kernel, far from the framework.
 
-- **[x86-64 HTTP server](https://github.com/HsHs-dev/x86-64-webserver)**: a concurrent web server written in assembly, using Linux system calls directly, with no libc. *Assembly, Linux*
-- **[RISC-V digit classifier](https://github.com/HsHs-dev/RISCV-ANN)**: matrix multiplication, ReLU and argmax classify handwritten digits using pretrained weights. *RISC-V assembly, CS61C*
-- **[UART terminal](https://github.com/HsHs-dev/riscv-uart-termios)**: serial communication with termios, exercised through a virtual terminal. *C, Linux*
+| Project | What it is |
+| :-- | :-- |
+| **[x86-64 HTTP server](https://github.com/HsHs-dev/x86-64-webserver)**<br><sub>Assembly, Linux</sub> | A concurrent web server written in assembly, using Linux system calls directly, with no libc. |
+| **[RISC-V digit classifier](https://github.com/HsHs-dev/RISCV-ANN)**<br><sub>RISC-V assembly, CS61C</sub> | Matrix multiplication, ReLU and argmax classify handwritten digits using pretrained weights. |
+| **[UART terminal](https://github.com/HsHs-dev/riscv-uart-termios)**<br><sub>C, Linux</sub> | Serial communication with termios, exercised through a virtual terminal. |
 
 **Courses:** [CMU 15-213 / CS:APP](https://github.com/HsHs-dev/ICS-15-213-2015), [C Programming: A Modern Approach](https://github.com/HsHs-dev/C-Programming-A-Modern-Approach), [Stanford CS106L](https://github.com/HsHs-dev/Stanford-CS106L)
 
@@ -78,8 +88,10 @@ Close to the kernel, far from the framework.
 
 Living in the shell, and learning how things break.
 
-- **[pwn.college](https://pwn.college/hacker/hshs-dev)**: my hacker profile, where I learn security by doing. *Linux, security*
-- **[Bash phonebook](https://github.com/HsHs-dev/bash-phonebook)**: a simple phonebook script. *Bash*
+| Project | What it is |
+| :-- | :-- |
+| **[pwn.college](https://pwn.college/hacker/hshs-dev)**<br><sub>Linux, security</sub> | My hacker profile, where I learn security by doing. |
+| **[Bash phonebook](https://github.com/HsHs-dev/bash-phonebook)**<br><sub>Bash</sub> | A simple phonebook script. |
 
 **Courses:** [Berkeley Sysadmin DeCal](https://github.com/HsHs-dev/SysadminDeCal), [OverTheWire Bandit](https://github.com/HsHs-dev/overthewire-bandit)
 
@@ -89,8 +101,10 @@ Living in the shell, and learning how things break.
 
 What the software finally stands on.
 
-- **[RISC-V processor](https://github.com/HsHs-dev/UCB-CS61C/tree/main/Project/proj3)**: a two-stage pipelined CPU with an ALU, register file, immediate generation and control logic. *Logisim, CS61C*
-- **[Hack assembler and VM translator](https://github.com/HsHs-dev/From-Nand-to-Tetris)**: follow a stack instruction through translation into machine code. *Java, Nand to Tetris*
+| Project | What it is |
+| :-- | :-- |
+| **[RISC-V processor](https://github.com/HsHs-dev/UCB-CS61C/tree/main/Project/proj3)**<br><sub>Logisim, CS61C</sub> | A two-stage pipelined CPU with an ALU, register file, immediate generation and control logic. |
+| **[Hack assembler and VM translator](https://github.com/HsHs-dev/From-Nand-to-Tetris)**<br><sub>Java, Nand to Tetris</sub> | Follow a stack instruction through translation into machine code. |
 
 **Courses:** [Berkeley CS61C](https://github.com/HsHs-dev/UCB-CS61C), [Nand to Tetris](https://github.com/HsHs-dev/From-Nand-to-Tetris)
 
@@ -100,9 +114,11 @@ What the software finally stands on.
 
 What I use to build everything above.
 
-- **[Pomocode](https://github.com/HsHs-dev/pomocode)**: a focus timer inside the editor, with status-bar controls and break reminders. *JavaScript, VS Code API*
-- **[Neovim configuration](https://github.com/HsHs-dev/nvim-config)**: language servers, debugging and the editor setup behind the work. *Lua*
-- **[bro](https://github.com/oovaa/bro/pull/12)**: my merged pull request, which gave this CLI its colors and progress spinner. *JavaScript, open source*
+| Project | What it is |
+| :-- | :-- |
+| **[Pomocode](https://github.com/HsHs-dev/pomocode)**<br><sub>JavaScript, VS Code API</sub> | A focus timer inside the editor, with status-bar controls and break reminders. |
+| **[Neovim configuration](https://github.com/HsHs-dev/nvim-config)**<br><sub>Lua</sub> | Language servers, debugging and the editor setup behind the work. |
+| **[bro](https://github.com/oovaa/bro/pull/12)**<br><sub>JavaScript, open source</sub> | My merged pull request, which gave this CLI its colors and progress spinner. |
 
 <sub><a href="#explore-by-domain">Back to domains</a></sub>
 
@@ -117,14 +133,59 @@ What I use to build everything above.
 
 My guides are [Teach Yourself CS](https://teachyourselfcs.com/) and [CS DIY](https://csdiy.wiki/en/). [The full map](./LEARNING.md) shows how the courses connect.
 
-## Technologies
+## Technologies <img src="./assets/orbit.svg" width="30" height="30" alt="" />
 
-- **Systems & languages:** C, C++, x86-64 Assembly, RISC-V, Java, Python, Lua, Bash, Logisim
-- **Web & mobile:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, React Native, Expo, Tailwind CSS, Vite, Motion
-- **Backend & data:** Node.js, Express, MongoDB, Mongoose, Firebase
-- **Tools & platforms:** Git, GitHub Actions, Linux, Neovim, VS Code, Jest, LÖVE2D, Render, Netlify
+<p>
+  <strong>Systems & languages</strong><br>
+  <img alt="C" src="https://img.shields.io/badge/C-263748?style=flat-square&logo=c&logoColor=9CDCFE">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-263748?style=flat-square&logo=cplusplus&logoColor=9CDCFE">
+  <img alt="x86-64 Assembly" src="https://img.shields.io/badge/x86--64%20Assembly-263748?style=flat-square&logoColor=9CDCFE">
+  <img alt="RISC-V" src="https://img.shields.io/badge/RISC--V-263748?style=flat-square&logo=riscv&logoColor=9CDCFE">
+  <img alt="Java" src="https://img.shields.io/badge/Java-263748?style=flat-square&logo=openjdk&logoColor=9CDCFE">
+  <img alt="Python" src="https://img.shields.io/badge/Python-263748?style=flat-square&logo=python&logoColor=9CDCFE">
+  <img alt="Lua" src="https://img.shields.io/badge/Lua-263748?style=flat-square&logo=lua&logoColor=9CDCFE">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-263748?style=flat-square&logo=gnubash&logoColor=9CDCFE">
+  <img alt="Logisim" src="https://img.shields.io/badge/Logisim-263748?style=flat-square&logoColor=9CDCFE">
+</p>
 
-## GitHub activity
+<p>
+  <strong>Web & mobile</strong><br>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-203D46?style=flat-square&logo=html5&logoColor=79DDEB">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-203D46?style=flat-square&logo=css&logoColor=79DDEB">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-203D46?style=flat-square&logo=javascript&logoColor=79DDEB">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-203D46?style=flat-square&logo=typescript&logoColor=79DDEB">
+  <img alt="React" src="https://img.shields.io/badge/React-203D46?style=flat-square&logo=react&logoColor=79DDEB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-203D46?style=flat-square&logo=nextdotjs&logoColor=79DDEB">
+  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-203D46?style=flat-square&logo=react&logoColor=79DDEB">
+  <img alt="Expo" src="https://img.shields.io/badge/Expo-203D46?style=flat-square&logo=expo&logoColor=79DDEB">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-203D46?style=flat-square&logo=tailwindcss&logoColor=79DDEB">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-203D46?style=flat-square&logo=vite&logoColor=79DDEB">
+  <img alt="Motion" src="https://img.shields.io/badge/Motion-203D46?style=flat-square&logoColor=79DDEB">
+</p>
+
+<p>
+  <strong>Backend & data</strong><br>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-283D33?style=flat-square&logo=nodedotjs&logoColor=9BDD98">
+  <img alt="Express" src="https://img.shields.io/badge/Express-283D33?style=flat-square&logo=express&logoColor=9BDD98">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-283D33?style=flat-square&logo=mongodb&logoColor=9BDD98">
+  <img alt="Mongoose" src="https://img.shields.io/badge/Mongoose-283D33?style=flat-square&logo=mongoose&logoColor=9BDD98">
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-283D33?style=flat-square&logo=firebase&logoColor=9BDD98">
+</p>
+
+<p>
+  <strong>Tools & platforms</strong><br>
+  <img alt="Git" src="https://img.shields.io/badge/Git-342E45?style=flat-square&logo=git&logoColor=C4B5FD">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-342E45?style=flat-square&logo=githubactions&logoColor=C4B5FD">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-342E45?style=flat-square&logo=linux&logoColor=C4B5FD">
+  <img alt="Neovim" src="https://img.shields.io/badge/Neovim-342E45?style=flat-square&logo=neovim&logoColor=C4B5FD">
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-342E45?style=flat-square&logo=visualstudiocode&logoColor=C4B5FD">
+  <img alt="Jest" src="https://img.shields.io/badge/Jest-342E45?style=flat-square&logo=jest&logoColor=C4B5FD">
+  <img alt="LÖVE2D" src="https://img.shields.io/badge/L%C3%96VE2D-342E45?style=flat-square&logoColor=C4B5FD">
+  <img alt="Render" src="https://img.shields.io/badge/Render-342E45?style=flat-square&logo=render&logoColor=C4B5FD">
+  <img alt="Netlify" src="https://img.shields.io/badge/Netlify-342E45?style=flat-square&logo=netlify&logoColor=C4B5FD">
+</p>
+
+## GitHub activity <img src="./assets/pulse.svg" width="30" height="30" alt="" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
