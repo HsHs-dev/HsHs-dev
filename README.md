@@ -4,7 +4,9 @@ I'm a self-taught computer science student and an MBBS candidate based in Saudi 
 
 My interests stretch from responsive interfaces to assembly language and computer architecture. I'm also curious about where computing and medicine meet.
 
-🌐 [My personal website](https://hshsdev.pages.dev/)
+<p align="center">
+  <a href="https://hshsdev.pages.dev/"><img src="./assets/contact-website.svg" width="306" alt="Hassan's Digital Space, my personal website" /></a>
+</p>
 
 ## Explore by domain
 
@@ -195,7 +197,6 @@ My guides are [Teach Yourself CS](https://teachyourselfcs.com/) and [CS DIY](htt
 ## Elsewhere
 
 <p align="center">
-  <a href="https://hshsdev.pages.dev/"><img src="./assets/contact-website.svg" width="306" alt="Hassan's Digital Space, my personal website" /></a>
   <a href="https://www.twitch.tv/hshs_dev"><img src="./assets/contact-twitch.svg" width="306" alt="Twitch" /></a>
   <a href="https://x.com/Hshs_dev"><img src="./assets/contact-x.svg" width="306" alt="X" /></a>
   <a href="https://www.linkedin.com/in/hshsdev/"><img src="./assets/contact-linkedin.svg" width="306" alt="LinkedIn" /></a>
