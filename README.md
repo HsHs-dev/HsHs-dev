@@ -23,7 +23,7 @@ Interfaces people can touch.
 | **[Arrows Combat docs](https://github.com/HsHs-dev/arrows-combat-docs)**<br><sub>Astro, Starlight</sub> | A documentation site for an Unreal Engine plugin. |
 | **[JavaScript projects](https://github.com/HsHs-dev/JS-Projects)**<br><sub>JavaScript</sub> | A bunch of projects I attempted. |
 
-**Courses:** [UW-Madison CS571](https://github.com/HsHs-dev/UW-Madison-CS571), [JavaScript30](https://github.com/HsHs-dev/javascript30), [Eloquent JavaScript](https://eloquentjavascript.net/)
+**Courses:** [UW-Madison CS571](https://github.com/HsHs-dev/UW-Madison-CS571) · [JavaScript30](https://github.com/HsHs-dev/javascript30) · [Eloquent JavaScript](https://eloquentjavascript.net/)
 
 <sub><a href="#explore-by-domain">Back to domains</a></sub>
 
@@ -50,7 +50,7 @@ From the browser to the database and back.
 | :-- | :-- |
 | **[Phonebook](https://github.com/HsHs-dev/phonebook-app)**<br><sub>Node.js, Express, MongoDB</sub> | A REST API and MongoDB-backed address book served alongside its frontend. [Demo](https://phonebook-app-05ao.onrender.com/) |
 
-**Courses:** [Full Stack Open](https://github.com/HsHs-dev/fullstack-open), [Full Stack Open: TypeScript](https://github.com/HsHs-dev/Typescript-Full-Stack-Open)
+**Courses:** [Full Stack Open](https://github.com/HsHs-dev/fullstack-open) · [Full Stack Open: TypeScript](https://github.com/HsHs-dev/Typescript-Full-Stack-Open)
 
 <sub><a href="#explore-by-domain">Back to domains</a></sub>
 
@@ -66,7 +66,7 @@ Data structures, and the design decisions around them.
 | **[Advent of Code 2025](https://github.com/HsHs-dev/aoc-2025)**<br><sub>C, JavaScript</sub> | My 2025 solutions, in two languages. |
 | **[Advent of Code 2023](https://github.com/HsHs-dev/Advent-Of-Code-2023-Solutions)**<br><sub>Java</sub> | My 2023 solutions. |
 
-**Courses:** [Berkeley CS61A](https://github.com/HsHs-dev/CS61A), [Berkeley CS61B](https://github.com/HsHs-dev/UCB-CS61B), [Princeton Algorithms](https://github.com/HsHs-dev/Algorithms), [MIT 6.031](https://github.com/HsHs-dev/MIT-Software-Construction-6.031), [Exercism](https://github.com/HsHs-dev/exercism-solutions)
+**Courses:** [Berkeley CS61A](https://github.com/HsHs-dev/CS61A) · [Berkeley CS61B](https://github.com/HsHs-dev/UCB-CS61B) · [Princeton Algorithms](https://github.com/HsHs-dev/Algorithms) · [MIT 6.031](https://github.com/HsHs-dev/MIT-Software-Construction-6.031) · [Exercism](https://github.com/HsHs-dev/exercism-solutions)
 
 <sub><a href="#explore-by-domain">Back to domains</a></sub>
 
@@ -80,7 +80,7 @@ Close to the kernel, far from the framework.
 | **[RISC-V digit classifier](https://github.com/HsHs-dev/RISCV-ANN)**<br><sub>RISC-V assembly, CS61C</sub> | Matrix multiplication, ReLU and argmax classify handwritten digits using pretrained weights. |
 | **[UART terminal](https://github.com/HsHs-dev/riscv-uart-termios)**<br><sub>C, Linux</sub> | Serial communication with termios, exercised through a virtual terminal. |
 
-**Courses:** [CMU 15-213 / CS:APP](https://github.com/HsHs-dev/ICS-15-213-2015), [C Programming: A Modern Approach](https://github.com/HsHs-dev/C-Programming-A-Modern-Approach), [Stanford CS106L](https://github.com/HsHs-dev/Stanford-CS106L)
+**Courses:** [CMU 15-213 / CS:APP](https://github.com/HsHs-dev/ICS-15-213-2015) · [C Programming: A Modern Approach](https://github.com/HsHs-dev/C-Programming-A-Modern-Approach) · [Stanford CS106L](https://github.com/HsHs-dev/Stanford-CS106L)
 
 <sub><a href="#explore-by-domain">Back to domains</a></sub>
 
@@ -93,7 +93,7 @@ Living in the shell, and learning how things break.
 | **[pwn.college](https://pwn.college/hacker/hshs-dev)**<br><sub>Linux, security</sub> | My hacker profile, where I learn security by doing. |
 | **[Bash phonebook](https://github.com/HsHs-dev/bash-phonebook)**<br><sub>Bash</sub> | A simple phonebook script. |
 
-**Courses:** [Berkeley Sysadmin DeCal](https://github.com/HsHs-dev/SysadminDeCal), [OverTheWire Bandit](https://github.com/HsHs-dev/overthewire-bandit)
+**Courses:** [Berkeley Sysadmin DeCal](https://github.com/HsHs-dev/SysadminDeCal) · [OverTheWire Bandit](https://github.com/HsHs-dev/overthewire-bandit)
 
 <sub><a href="#explore-by-domain">Back to domains</a></sub>
 
@@ -106,7 +106,7 @@ What the software finally stands on.
 | **[RISC-V processor](https://github.com/HsHs-dev/UCB-CS61C/tree/main/Project/proj3)**<br><sub>Logisim, CS61C</sub> | A two-stage pipelined CPU with an ALU, register file, immediate generation and control logic. |
 | **[Hack assembler and VM translator](https://github.com/HsHs-dev/From-Nand-to-Tetris)**<br><sub>Java, Nand to Tetris</sub> | Follow a stack instruction through translation into machine code. |
 
-**Courses:** [Berkeley CS61C](https://github.com/HsHs-dev/UCB-CS61C), [Nand to Tetris](https://github.com/HsHs-dev/From-Nand-to-Tetris)
+**Courses:** [Berkeley CS61C](https://github.com/HsHs-dev/UCB-CS61C) · [Nand to Tetris](https://github.com/HsHs-dev/From-Nand-to-Tetris)
 
 <sub><a href="#explore-by-domain">Back to domains</a></sub>
 
