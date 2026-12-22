@@ -135,7 +135,7 @@ What I use to build everything above.
 
 My guides are [Teach Yourself CS](https://teachyourselfcs.com/) and [CS DIY](https://csdiy.wiki/en/). [The full map](./LEARNING.md) shows how the courses connect.
 
-## Technologies <img src="./assets/orbit.svg" width="30" height="30" alt="" />
+## Technologies <img src="./assets/title-technologies.svg" width="44" height="44" align="absmiddle" alt="" />
 
 <p>
   <strong>Systems & languages</strong><br>
@@ -187,7 +187,7 @@ My guides are [Teach Yourself CS](https://teachyourselfcs.com/) and [CS DIY](htt
   <img alt="Netlify" src="https://img.shields.io/badge/Netlify-342E45?style=flat-square&logo=netlify&logoColor=C4B5FD">
 </p>
 
-## GitHub activity <img src="./assets/pulse.svg" width="30" height="30" alt="" />
+## GitHub activity <img src="./assets/title-activity.svg" width="44" height="44" align="absmiddle" alt="" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
