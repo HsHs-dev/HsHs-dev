@@ -117,4 +117,4 @@ flowchart TD
 
 <sub>A map of my learning, not a finished checklist. Some paths overlap, some are still being explored, and there is always more to discover.</sub>
 
-Every course and repository is listed by layer on [my profile](https://github.com/HsHs-dev).
+Every course and repository is listed by domain on [my profile](https://github.com/HsHs-dev).
